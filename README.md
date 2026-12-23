@@ -1,8 +1,10 @@
 # VerseFrame Studio
 
-Local karaoke and synchronized lyric video production.
+**Architecture study · Implementation paused**
 
-**Status: architecture and planning complete; implementation paused pending host validation and explicit resumption.** No application, model execution, Docker image, or media export has been verified for this project.
+[Requirements](#agreed-requirements) · [Planning documents](#planning-documents) · [Learning guides](#learning-guides-and-reusable-components)
+
+Host validation is the next milestone. The application, model execution, Docker image and media export remain unverified.
 
 VerseFrame Studio is designed to turn authorized source videos into reviewed karaoke videos. It preserves the original picture, separates singing from accompaniment, gathers and transcribes English lyrics, aligns them to the recording, and renders configurable timing cues. It is designed for general use.
 
@@ -42,3 +44,7 @@ Keep these guides current as setup, dependencies, APIs, permissions, and verifie
 ## Publication maintenance — 2026-11-15
 
 Public documentation was generalized to separate reusable project information from owner-specific operational context. Private handoffs retain necessary continuity. Review future public changes for personal identifiers, device inventory and private repository names. Earlier Git revisions are unchanged.
+
+---
+
+[Michael Tolson](https://github.com/Mtolson415) · [Portfolio](https://miketolson.com/)
